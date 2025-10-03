@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="scripts.js" defer></script>
+    <link rel="stylesheet" href="styles.css">
+    <title>JewBank</title>
+</head>
+<body>
+    <main>
+        <header>
+            <h1> JewBank</h1>
+        </header>
+
+        <div class="container">
+            <div class="menu">
+                <label>
+                    Número do cartão
+                    <input type="text" maxlength="19" placeholder="0000 0000 0000 0000" id="card-number">
+                </label>
+                <label>
+                    Nome do titular
+                    <input type="text" placeholder="Como impresso no cartão" id="card-name">
+                </label>
+                
+                <div class="menu-data-bottom">
+                    <label>
+                        Data de validade
+                        <input type="text" maxlength="5" placeholder="MM/AA" id="card-expiry">
+                    </label>
+                    <label>
+                        CVV
+                        <input type="text" maxlength="3" placeholder="000" id="card-cvv">
+                    </label>
+                </div>
+
+                <p id="text-color-card">Escolha a cor do seu cartão</p>
+
+                <div class="card-color">
+                    <div id="white-card"></div>
+                    <div id="black-card"></div>
+                    <div id="gold-card"></div>
+                    <div id="super-heavy-card"></div>
+
+                    <button id="submit"> validar </button>
+                </div>  
+
+            </div>
+            <div class="card-container">
+                <div class="card">
+                    <h1 id="title-card">JewBank</h1>
+                    <img src="img/chip-card.png" alt="" id="chip">
+                    <img id="flag-card" alt="bandeira" class="flag">
+                </div>
+            </div>
+        </div>
+    </main>
+</body>
+</html>
