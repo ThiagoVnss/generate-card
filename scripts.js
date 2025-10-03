@@ -97,7 +97,7 @@ function detectFlag(number) {
 };
 
 cardNumber.addEventListener('input', (e) => {
-    let value = e.target.value.trim();
+    let value = e.target.value.replace(/\s/g, '');
     let flag = detectFlag(value);
 
     if (flag) {
